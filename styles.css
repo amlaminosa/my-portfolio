@@ -2652,3 +2652,12 @@ body.modal-open {
     gap: 20px;
   }
 }
+
+/* =========================================
+   23. VIDEO EDITING - CENTERED VIDEOS
+   ========================================= */
+
+.video-list {
+  margin-left: auto;
+  margin-right: auto;
+}
