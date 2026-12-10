@@ -2663,43 +2663,26 @@ body.modal-open {
 }
 
 /* =========================================
-   24. VIDEO EDITING - DARK GREEN BACKGROUND
+   24. VIDEO EDITING - GREEN PANEL BEHIND EACH VIDEO
    ========================================= */
 
-.video-section {
-  background: var(--dark);
-  color: var(--white);
-}
-
-.video-section .section-label {
-  color: var(--gold);
-}
-
-.video-section .work-heading h2 {
-  color: var(--white);
-}
-
-.video-section .work-heading h2 span {
-  color: var(--gold);
-}
-
-.video-section .work-heading p {
-  color: rgba(255, 255, 255, 0.75);
-}
-
-.video-section .project-gallery-info {
-  border-bottom-color: var(--gold);
-}
-
-.video-section .project-tag {
-  background: var(--gold);
-  color: var(--dark);
-}
-
-.video-section .project-gallery-info h3 {
-  color: var(--white);
-}
-
-.video-section .video-frame {
+.video-frame {
   background: var(--green);
+  padding: 18px;
+  border-bottom: 5px solid var(--gold);
+}
+
+.video-frame iframe {
+  position: static;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  background: var(--dark);
+}
+
+@media (max-width: 650px) {
+  .video-frame {
+    padding: 10px;
+  }
 }
