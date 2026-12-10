@@ -2607,3 +2607,48 @@ body.modal-open {
     font-size: 24px;
   }
 }
+
+/* =========================================
+   22. PORTFOLIO PAGE - VIDEO EDITING
+   ========================================= */
+
+.video-section {
+  background: var(--white);
+}
+
+.work-heading p {
+  max-width: 560px;
+  margin-top: 22px;
+  color: var(--grey);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.video-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--dark);
+  border-bottom: 5px solid var(--gold);
+}
+
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 650px) {
+  .video-list {
+    gap: 20px;
+  }
+}
